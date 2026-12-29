@@ -3124,7 +3124,7 @@
         </svg>
       </button>
     </div>
-    <button class="header-action" id="sentence-book" type="button" aria-label="Ins Inselbuch" title="Ins Inselbuch" hidden="">
+    <button class="header-action" id="sentence-book" type="button" aria-label="Inselbuch" title="Inselbuch" hidden="">
       <img data-art="mapIcon" width="44" height="44" alt="">
     </button>
     <div class="reading-size" id="reading-size" role="group" aria-label="Schriftgröße" hidden="">
@@ -3861,7 +3861,7 @@
           </button>
           <button class="primary" id="outro-cinema" type="button" aria-haspopup="dialog" aria-controls="screening" hidden="">Zum Film <span class="arrow" aria-hidden="true">→</span></button>
           <button class="text-button" id="outro-camp" type="button" hidden="">Zum Lagerfeuer</button>
-          <button class="text-button" id="outro-book" type="button" hidden="">Ins Inselbuch</button>
+          <button class="text-button" id="outro-book" type="button" hidden="">Inselbuch</button>
           <button class="text-button" id="outro-prev" type="button" hidden="">Zurück</button>
         </div>
       </div>
@@ -3894,7 +3894,7 @@
         </div>
         <div class="story-chat" id="ending-dialogue" hidden=""></div>
         <div class="ending-actions">
-          <button class="primary" id="ending-book" type="button">Ins Inselbuch <span class="arrow" aria-hidden="true">→</span></button>
+          <button class="primary" id="ending-book" type="button">Inselbuch <span class="arrow" aria-hidden="true">→</span></button>
           <button class="text-button" id="ending-cinema" type="button" aria-haspopup="dialog" aria-controls="screening" hidden="">Zum Film <span class="arrow" aria-hidden="true">→</span></button>
           <button class="text-button" id="replay" type="button">Noch mal spielen</button>
         </div>
@@ -4824,7 +4824,6 @@
         notebook: {
           name: 'Inselbuch',
           heading: 'Mein Inselbuch',
-          openLabel: 'Ins Inselbuch',
           art: 'scrapbookMap',
           alt: 'Eine Karte vom Strand über die Fossilbucht, den Bilderpfad, den Wasserfall, den Vulkan und das Festtor bis zum Laternenfest.',
           places: bookPlaces,
@@ -4975,7 +4974,7 @@
         introEndLabel: 'Brief lesen ', firstChapter: 'meadow',
         chapters: Object.fromEntries(mountainIds.map((id, i) => [id, { number: 'Kapitel ' + (i + 1), ...mountainStops[id] }])),
         notebook: {
-          name: 'Bergbuch', heading: 'Mein Bergbuch', openLabel: 'Ins Bergbuch', art: 'mountainMap',
+          name: 'Bergbuch', heading: 'Mein Bergbuch', art: 'mountainMap',
           alt: 'Die Spur führt von der Wiese über Bach und Wald zur Hütte, zum See und auf die Lichtung.',
           places: Object.fromEntries(mountainIds.map((id, i) => [id, {
             ...mountainStops[id], label: mountainStops[id].name, x: [17, 50, 83, 83, 50, 17][i] + '%', y: i < 3 ? '74%' : '25%'
@@ -5173,7 +5172,7 @@
         introEndLabel: 'In den Wald ', firstChapter: 'leaves',
         chapters: Object.fromEntries(jungleIds.map((id,i) => [id, { number: 'Kapitel ' + (i+1), ...jungleStops[id] }])),
         notebook: {
-          name: 'Dschungelbuch', heading: 'Mein Dschungelbuch', openLabel: 'Ins Dschungelbuch', art: 'jMap',
+          name: 'Dschungelbuch', heading: 'Mein Dschungelbuch', art: 'jMap',
           alt: 'Der Weg führt über die Brücke zum Baum, zur Küche, zu den Trommeln und zur Bühne.',
           places: Object.fromEntries(jungleIds.map((id,i) => [id, { ...jungleStops[id], label: jungleStops[id].name,
             x: [16,49,84,84,51,16][i] + '%', y: i < 3 ? '75%' : '25%' }]))
@@ -5348,7 +5347,7 @@
         introEndLabel:'Zur Flasche ', firstChapter:'bottle',
         chapters:Object.fromEntries(seaIds.map((id,i)=>[id,{number:'Kapitel '+(i+1), ...seaStops[id]}])),
         notebook:{
-          name:'Meerbuch',heading:'Mein Meerbuch',openLabel:'Ins Meerbuch',art:'seaMap',
+          name:'Meerbuch',heading:'Mein Meerbuch',art:'seaMap',
           alt:'Ein U-Boot taucht durch das Riff. Links liegt die Höhle zwischen bunten Korallen.',
           places:Object.fromEntries(seaIds.map((id,i)=>[id,{...seaStops[id],label:seaStops[id].name,x:[17,50,83,83,50,17][i]+'%',y:i<3?'75%':'20%'}]))
         },
@@ -5385,7 +5384,7 @@
       cover:{art:'castleGate',alt:'Schloss Mondstein im Abendlicht.'},
       teaser:'Riff will Kekse bestellen. Doch vor eurem Bett stehen zwei Rittergeister!',
       entry:{
-        id:'sea-to-castle', from:'sea', title:'Mit dem Dino-ICE', button:'Zum Bahnhof',
+        id:'sea-to-castle', from:'sea', title:'Der Dino-ICE', button:'Zum Bahnhof',
         invitation:'Mit dem Dino-ICE in den Urlaub', requirement:'Fahre zuerst mit dem Dino-ICE.',
         repeat:'Zugfahrt wiederholen', saveKey:trainKey,
         cover:{art:'trainStation',alt:'Lokführerin Tilda winkt aus dem Dino-ICE.'},
@@ -5416,9 +5415,9 @@
           {title:'Die Mondglocke',backdrop:'castleKnights',alt:()=>'Poldi und Kunibert erzählen von der Mondglocke.',
            text:()=>'„Jemand hat die Mondglocke geläutet!“, flüstert Poldi. „Jetzt erwachen die Bilder und die leeren Rüstungen.“\nRiff wird rot. „Ich wollte doch nur Kekse bestellen.“\n\n„Beim zweiten Schlag endet der Zauber“, sagt Kunibert. „Aber unsere Hände greifen durch das Seil hindurch.“\n„Dann suchen wir die Glocke!“, sagst du.'}
         ],
-        introEndLabel:'Zur Schlosskarte ',
+        introEndLabel:'Schlosskarte ',
         notebook:{
-          name:'Schlosskarte',heading:'Bonusbuch · Geisterschloss',openLabel:'Schlosskarte öffnen',
+          name:'Schlosskarte',heading:'Bonusbuch · Geisterschloss',
           art:'castleMap',alt:'Schloss Mondstein bei Nacht. Über dem Festsaal hängt eine Glocke im Turm.',
           preview:true,
           places:{
@@ -5769,7 +5768,6 @@
           notebook: {
             name: 'Stadtbuch',
             heading: 'Mein Stadtbuch',
-            openLabel: 'Ins Stadtbuch',
             art: 'cityMap',
             alt: 'Eine Karte der Dino-Stadt mit Hafen, Markt, Park, Bäckerei, Brunnen und Bücherei.',
             places: {
@@ -9599,6 +9597,10 @@
       }
     }
 
+    function shelfTitle(book) {
+      return book.title.replace(/^Dino-/, '');
+    }
+
     function makeSeries() {
       const observer = new ResizeObserver(alignSeriesLocks);
       for (const [index, book] of books.entries()) {
@@ -9646,7 +9648,7 @@
         number.append(achievement);
         const heading = document.createElement('h2');
         heading.id = 'volume-' + book.id;
-        heading.textContent = book.title;
+        heading.textContent = shelfTitle(book);
         const teaser = document.createElement('p');
         teaser.textContent = book.teaser ?? '';
         teaser.hidden = !book.teaser;
@@ -9671,7 +9673,7 @@
         notebook.className = 'text-button';
         notebook.type = 'button';
         notebook.dataset.seriesMap = book.id;
-        notebook.textContent = book.content?.notebook?.openLabel ?? '';
+        notebook.textContent = book.content?.notebook?.name ?? '';
         notebook.addEventListener('click', () => {
           if (bookAccess(book) !== 'ready') return;
           activateBook(book);
@@ -9732,7 +9734,7 @@
       button.replaceChildren(...byId('outro-travel').cloneNode(true).childNodes);
       card.teaser.hidden = true;
       card.notebook.hidden = false;
-      card.notebook.textContent = notebook.openLabel;
+      card.notebook.textContent = notebook.name;
       if (finished) {
         setJourneyCard(button,next);
         button.onclick = () => openTransition(next);
@@ -9753,6 +9755,7 @@
     }
 
     function updateSeries() {
+      const discoverLabel = 'Buch entdecken';
       byId('series-session').hidden = school.free;
       for (const indicator of document.querySelectorAll('.play-mode')) {
         indicator.innerHTML = indicator.hidden ? '' : playModeLabel();
@@ -9776,7 +9779,7 @@
         card.lock.hidden = access === 'ready' || bonusTrip;
         card.state.hidden = access === 'ready';
         card.label.textContent = bonusTrip ? 'Freigeschaltet' : 'Gesperrt';
-        card.requirement.textContent = access === 'locked' ? 'Lies ' + origin.title + ' bis zum Ende.'
+        card.requirement.textContent = access === 'locked' ? 'Lies „' + shelfTitle(origin) + '“ bis zum Ende.'
           : access === 'transition' ? (book.entry.requirement ?? 'Erst kommt die Überfahrt.')
           : access === 'school' ? 'Du brauchst einen Geheimcode für dieses Buch.'
           : access === 'pending' ? 'Dieses Abenteuer ist in Vorbereitung.' : '';
@@ -9799,13 +9802,13 @@
         card.count.textContent = collected + ' von ' + card.places.length + ' Bildern gesammelt';
         const endsAtMap = notebook && adventure?.introDone && !book.content.isSolved(adventure) && !book.content.nextChapter(adventure);
         if (access === 'ready') {
-          card.button.textContent = finished ? 'Buch entdecken' : endsAtMap ? notebook.name + ' öffnen' : adventure?.introDone || replaying ? 'Weiterspielen' : 'Geschichte starten';
+          card.button.textContent = finished ? discoverLabel : endsAtMap ? notebook.name : adventure?.introDone || replaying ? 'Weiterspielen' : 'Geschichte starten';
         }
         if (classroom(book)) {
           const next = classNext(book);
           const chapter = lessons.find(l => l.book === book && l.id === next);
           card.button.textContent = chapter ? (adventure?.book[next] ? 'Wiederholen' : 'Weiterspielen') + ' · Kapitel ' + chapter.number
-            : classroom(book).finished || !book.content.isSolved(adventure) ? 'Buch entdecken' : 'Zum Schluss';
+            : classroom(book).finished || !book.content.isSolved(adventure) ? discoverLabel : 'Zum Schluss';
         }
         card.notebook.hidden = access !== 'ready' || finished || !notebook || Boolean(endsAtMap);
         if (classroom(book)) card.notebook.hidden = access !== 'ready' || !adventure || !classNext(book);
@@ -9815,7 +9818,7 @@
             card.button.textContent = 'Zum Lagerfeuer';
             card.notebook.hidden = false;
           } else if (!permitted(book, next ?? book.content.replayOutroChapter)) {
-            card.button.textContent = notebook.name + ' öffnen';
+            card.button.textContent = notebook.name;
             card.notebook.hidden = true;
           } else if (!next && book.content.isSolved(adventure)) {
             showSeriesAdventure(book, card, adventure);
@@ -9826,13 +9829,13 @@
           card.route.picture.src = art[trainArt(book.entry.cover.art,seriesProgress.hero)];
           card.notebook.hidden = true;
           if (access === 'ready') card.button.textContent = classroom(book)?.current ? book.entry.button
-            : adventure?.introDone ? notebook.openLabel
+            : adventure?.introDone ? discoverLabel
             : adventure?.introStep ? 'Weiterlesen' : 'Geschichte starten';
         }
         // An earlier reset can lock this book. Its own save can still be cleared.
         card.restart.hidden = (!school.free && Boolean(classroom(book))) || !adventure || (access !== 'ready' && !adventure.introDone);
         card.restart.textContent = access === 'ready' ? 'Buch neu starten' : 'Spielstand löschen';
-        card.restart.setAttribute('aria-label', access === 'ready' ? book.title + ' neu starten' : 'Spielstand löschen für ' + book.title);
+        card.restart.setAttribute('aria-label', access === 'ready' ? shelfTitle(book) + ' neu starten' : 'Spielstand löschen für ' + shelfTitle(book));
         card.tools.hidden = card.notebook.hidden && card.restart.hidden;
         if (card.route) {
           const completed = access === 'ready' && seriesProgress.finishedTrips.has(book.entry.id);
@@ -9921,7 +9924,7 @@
       const saved = loadBookProgress(destination);
       const showMap = destination.content.notebook.preview ? saved?.introDone
         : destination.content.isSolved(saved) && seriesProgress.finishedBooks.has(destination.id);
-      onward.textContent = classTrip ? arrival.button : showMap ? destination.content.notebook.openLabel
+      onward.textContent = classTrip ? arrival.button : showMap ? destination.content.notebook.name
         : saved?.introDone ? 'Weiterspielen' : arrival.button;
       onward.hidden = bookAccess(destination) !== 'ready';
       onward.onclick = () => {
@@ -10407,18 +10410,15 @@
       const notebook = activeBook.content.notebook;
       byId('book-heading').textContent = notebook.heading;
       byId('book-map').classList.toggle('castle-preview',Boolean(notebook.preview));
-      byId('book-heading').nextElementSibling.textContent = notebook.preview
-        ? 'Tippe auf einen Ort für einen ersten Blick ins Schloss.'
-        : 'Wähle einen Ort zum Spielen oder sieh dir deine Bilder an.';
       const map = byId('book-map-picture');
       map.alt = notebook.alt;
       map.src = art[notebook.art];
       byId('book-replay').querySelector('img').src = map.src;
       byId('book-map').setAttribute('aria-label', notebook.heading);
       const mapButton = byId('sentence-book');
-      mapButton.setAttribute('aria-label', notebook.openLabel);
-      mapButton.title = notebook.openLabel;
-      byId('outro-book').textContent = notebook.openLabel;
+      mapButton.setAttribute('aria-label', notebook.name);
+      mapButton.title = notebook.name;
+      byId('outro-book').textContent = notebook.name;
       for (const pin of bookPins.values()) pin.button.remove();
       bookPins.clear();
       // The beach earns a picture but has no classroom chapter number.
@@ -12595,7 +12595,7 @@
       byId('ending-line').textContent = stoneFound ? `${name} hat den Sternenstein gefunden. Der Weg zurück zum Fest führt am Pustevulkan vorbei.`
         : id === 'harbor' ? 'Die Torwache schickt dich zum Bilderpfad. Dort zeigt dir Kiki den Weg zum Wasserfall.' : place.caption;
       const next = nextAfterCompletion();
-      byId('ending-book').firstChild.textContent = activeBook.content.finale && id === activeBook.content.replayOutroChapter ? activeBook.content.finale : next === 'sentence' ? 'Zum letzten Rätsel ' : next ? 'Nächstes Kapitel ' : notebook.openLabel + ' ';
+      byId('ending-book').firstChild.textContent = activeBook.content.finale && id === activeBook.content.replayOutroChapter ? activeBook.content.finale : next === 'sentence' ? 'Zum letzten Rätsel ' : next ? 'Nächstes Kapitel ' : notebook.name + ' ';
       if (endingNeedsCamp(next) && level !== activeBook.content.replayOutroChapter) byId('ending-book').firstChild.textContent = 'Zum Lagerfeuer ';
       byId('replay').hidden = stoneFound;
       save();
